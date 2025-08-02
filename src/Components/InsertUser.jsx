@@ -7,7 +7,8 @@ function InsertUser() {
 
     const handleSubmit = (e) => {
         e.preventDefault();
-        axios.post(`${import.meta.env.VITE_API_URL}/insert`, {
+        axios.post(`http://ec2-44-247-106-44.us-west-2.compute.amazonaws.com:8080
+insert`, {
             id,
             name
         })
